@@ -78,7 +78,7 @@ tests/      Hand-worked checks of the scores
 
 ## Quick start
 
-You need Python 3.9 or later. There is nothing to install.
+You need Python 3.10 or later. There is nothing to install.
 
 ```bash
 git clone https://github.com/SpeedyLabX/warning-before-the-evening-peak.git
