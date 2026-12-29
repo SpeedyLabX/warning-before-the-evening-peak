@@ -1,0 +1,27 @@
+result,network,condition,value,unit,paper_section
+exposure_below_trigger,Canterbury,trigger 25 ug/m3,56.4,percent of above-guideline exposure,4.1
+exposure_below_trigger,Melbourne,trigger 25 ug/m3,50.2,percent of above-guideline exposure,4.1
+exposure_below_trigger,Canterbury,trigger 30 ug/m3,68.9,percent of above-guideline exposure,4.1
+exposure_below_trigger,Melbourne,trigger 30 ug/m3,62.4,percent of above-guideline exposure,4.1
+station_days,Canterbury,full record,25345,station-days,4.1
+station_days,Melbourne,full record,33603,station-days,4.1
+forecast_gain_in_matched_exposure_coverage,Canterbury,1 day ahead,0.7,percentage points,4.2
+forecast_gain_in_matched_exposure_coverage,Canterbury,2 days ahead,7.1,percentage points,4.2
+forecast_gain_in_matched_exposure_coverage,Canterbury,3 days ahead,14.9,percentage points,4.2
+alert_rate_without_forecast,Canterbury,3 days ahead,6.5,percent of station-days,4.2
+alert_rate_with_forecast,Canterbury,3 days ahead,8.7,percent of station-days,4.2
+exceedance_days_caught_pollution_record_only,Canterbury,1 day ahead,46.9,percent of exceedance days,4.2
+exceedance_days_caught_pollution_record_only,Canterbury,2 days ahead,43.4,percent of exceedance days,4.2
+exceedance_days_caught_pollution_record_only,Canterbury,3 days ahead,41.4,percent of exceedance days,4.2
+exceedance_days_caught_pollution_record_only,Melbourne,1 day ahead,62.1,percent of exceedance days,4.2
+exceedance_days_caught_pollution_record_only,Melbourne,2 days ahead,33.6,percent of exceedance days,4.2
+exceedance_days_caught_pollution_record_only,Melbourne,3 days ahead,2.9,percent of exceedance days,4.2
+stream_contribution,Canterbury,weather forecast (2 days ahead),0.150,exact Shapley value of matched exposure coverage (total gain 0.232),4.2
+stream_contribution,Canterbury,neighbouring stations (2 days ahead),0.041,exact Shapley value of matched exposure coverage (total gain 0.232),4.2
+stream_contribution,Canterbury,two-height temperature gradient (2 days ahead),0.031,exact Shapley value of matched exposure coverage (total gain 0.232),4.2
+stream_contribution,Canterbury,surface weather (2 days ahead),0.009,exact Shapley value of matched exposure coverage (total gain 0.232),4.2
+explanation_fidelity,not stated,tree SHAP,0.201,deletion-insertion area,4.2
+explanation_fidelity,not stated,split gain,0.179,deletion-insertion area,4.2
+explanation_fidelity,not stated,permutation importance,0.157,deletion-insertion area,4.2
+explanation_fidelity,not stated,leave-one-out,-0.021,deletion-insertion area,4.2
+explanation_fidelity,not stated,random ranking,-0.026,deletion-insertion area,4.2

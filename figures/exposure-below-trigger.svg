@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="337" viewBox="0 0 760 337" role="img" aria-labelledby="title desc">
+<title id="title">Half the exposure falls on days the trigger never flags</title>
+<desc id="desc">Share of above-guideline PM2.5 exposure on days whose daily mean does not pass 25 micrograms per cubic metre: Canterbury 56.4 percent; Melbourne 50.2 percent.</desc>
+<rect x="0" y="0" width="760" height="337" fill="#0A0A0A"/>
+<rect x="20" y="21" width="7" height="7" fill="#C8FF32"/>
+<text x="36" y="29" fill="#C2C2C2" font-size="13" font-weight="500" font-family="IBM Plex Mono, Consolas, monospace" text-anchor="start">SPEEDYLABX / PUBLISHED RESULT</text>
+<text x="20" y="71" fill="#F5F5F5" font-size="27" font-weight="700" font-family="Space Grotesk, Inter, Arial, sans-serif" text-anchor="start">Half the exposure falls on days the trigger never flags</text>
+<text x="20" y="99" fill="#C2C2C2" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" text-anchor="start">Share of PM2.5 exposure above 15 µg/m³ on days with a mean of 25 µg/m³ or less</text>
+<text x="20" y="143" fill="#F5F5F5" font-size="18" font-weight="600" font-family="Inter, Arial, sans-serif" text-anchor="start">Canterbury, New Zealand</text>
+<text x="740" y="143" fill="#C2C2C2" font-size="15" font-weight="400" font-family="Inter, Arial, sans-serif" text-anchor="end">25,345 station-days</text>
+<rect x="20" y="154" width="406.08" height="38" fill="#C8FF32"/>
+<rect x="426.08" y="154" width="313.92" height="38" fill="#4A4A4A"/>
+<text x="30" y="179" fill="#0A0A0A" font-size="17" font-weight="700" font-family="Inter, Arial, sans-serif" text-anchor="start">56.4% never flagged</text>
+<text x="730" y="179" fill="#F5F5F5" font-size="17" font-weight="600" font-family="Inter, Arial, sans-serif" text-anchor="end">43.6% on flagged days</text>
+<text x="20" y="236" fill="#F5F5F5" font-size="18" font-weight="600" font-family="Inter, Arial, sans-serif" text-anchor="start">Melbourne, Australia</text>
+<text x="740" y="236" fill="#C2C2C2" font-size="15" font-weight="400" font-family="Inter, Arial, sans-serif" text-anchor="end">33,603 station-days</text>
+<rect x="20" y="247" width="361.44" height="38" fill="#C8FF32"/>
+<rect x="381.44" y="247" width="358.56" height="38" fill="#4A4A4A"/>
+<text x="30" y="272" fill="#0A0A0A" font-size="17" font-weight="700" font-family="Inter, Arial, sans-serif" text-anchor="start">50.2% never flagged</text>
+<text x="730" y="272" fill="#F5F5F5" font-size="17" font-weight="600" font-family="Inter, Arial, sans-serif" text-anchor="end">49.8% on flagged days</text>
+<text x="20" y="317" fill="#C2C2C2" font-size="15" font-weight="400" font-family="Inter, Arial, sans-serif" text-anchor="start">A perfect forecast of the daily label would still miss the lime share.</text>
+</svg>

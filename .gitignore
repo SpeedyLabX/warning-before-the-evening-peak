@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+*:Zone.Identifier
+
+# Raw monitoring records and manuscript files are never committed
+data/
+sources/

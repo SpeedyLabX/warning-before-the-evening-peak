@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Please cite the published paper."
+title: "Warning Before the Evening Peak: paper companion"
+type: software
+license: MIT
+authors:
+  - name: "SpeedyLabX"
+repository-code: "https://github.com/SpeedyLabX/warning-before-the-evening-peak"
+keywords:
+  - air quality
+  - PM2.5
+  - public health
+  - warning verification
+  - exposure
+preferred-citation:
+  type: conference-paper
+  title: "Warning Before the Evening Peak: Health-Centred Air Quality Alerts in New Zealand and Australia"
+  authors:
+    - family-names: Le
+      given-names: Thu
+      orcid: "https://orcid.org/0009-0008-3480-8311"
+    - family-names: Le
+      given-names: Gia-Hung Nguyen
+      orcid: "https://orcid.org/0009-0003-7120-8167"
+    - family-names: Hoang
+      given-names: Gia-Bao Pham
+      orcid: "https://orcid.org/0009-0004-4715-8777"
+    - family-names: Huynh
+      given-names: Quoc Viet
+      orcid: "https://orcid.org/0009-0003-8727-9998"
+  collection-title: "AI 2026: Advances in Artificial Intelligence"
+  conference:
+    name: "Australasian Joint Conference on Artificial Intelligence (AJCAI 2026)"
+  publisher:
+    name: Springer
+  date-published: "2026-12-06"
+  year: 2026
+  start: 899
+  end: 911
+  doi: 10.1007/978-981-92-8964-6_70
